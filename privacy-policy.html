@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy – Toolcast Recovery</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: #0a0b1a;
+      color: #e2e4f0;
+      line-height: 1.75;
+      padding: 48px 16px 80px;
+    }
+    .wrap {
+      max-width: 680px;
+      margin: 0 auto;
+      background: #0f1130;
+      border: 1px solid rgba(157, 141, 240, 0.18);
+      border-radius: 14px;
+      padding: 48px 56px;
+      box-shadow: 0 0 60px rgba(100, 80, 220, 0.08);
+    }
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      margin-bottom: 36px;
+    }
+    .logo-icon {
+      width: 38px;
+      height: 38px;
+      background: #0d1340;
+      border: 1px solid rgba(157, 141, 240, 0.35);
+      border-radius: 9px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #9d8df0;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: -0.5px;
+    }
+    .logo-name {
+      font-size: 16px;
+      font-weight: 600;
+      color: #c4bcf7;
+      letter-spacing: 0.01em;
+    }
+    .logo-name span {
+      color: #9d8df0;
+    }
+    h1 {
+      font-size: 26px;
+      font-weight: 700;
+      margin-bottom: 6px;
+      color: #f0eeff;
+    }
+    .meta {
+      font-size: 13px;
+      color: #6b6fa8;
+      margin-bottom: 36px;
+    }
+    h2 {
+      font-size: 14px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #9d8df0;
+      margin: 32px 0 10px;
+    }
+    p {
+      font-size: 15px;
+      color: #b0b4d8;
+      margin-bottom: 12px;
+    }
+    ul {
+      padding-left: 20px;
+      margin-bottom: 12px;
+    }
+    li {
+      font-size: 15px;
+      color: #b0b4d8;
+      margin-bottom: 6px;
+    }
+    li::marker { color: #9d8df0; }
+    a { color: #a897f5; text-decoration: none; }
+    a:hover { color: #c4bcf7; text-decoration: underline; }
+    hr {
+      border: none;
+      border-top: 1px solid rgba(157, 141, 240, 0.15);
+      margin: 36px 0;
+    }
+    .footer {
+      font-size: 13px;
+      color: #4a4d6e;
+      text-align: center;
+      margin-top: 36px;
+    }
+    @media (max-width: 600px) {
+      .wrap { padding: 32px 24px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="logo">
+      <div class="logo-icon">€$</div>
+      <span class="logo-name">Toolcast <span>Recovery</span></span>
+    </div>
+
+    <h1>Privacy Policy</h1>
+    <p class="meta">Last updated: December 5, 2024</p>
+
+    <p>Toolcast Recovery is a Stripe App that helps SaaS businesses recover failed subscription payments. This policy explains what data we access, how we use it, and your rights.</p>
+
+    <h2>Data We Access</h2>
+    <p>When installed, Toolcast Recovery reads the following Stripe data via Stripe's API:</p>
+    <ul>
+      <li>Customer details (name, email, metadata)</li>
+      <li>Invoice status and payment history</li>
+      <li>Payment intent decline codes</li>
+      <li>Subscription status</li>
+    </ul>
+    <p>We access only what is necessary to operate the recovery service. We do not access financial account numbers, card details, or any data outside the permissions you grant during installation.</p>
+
+    <h2>How We Use This Data</h2>
+    <p>Accessed data is used exclusively to:</p>
+    <ul>
+      <li>Detect failed payments and their decline reasons</li>
+      <li>Trigger and personalize recovery email sequences</li>
+      <li>Display recovery status and history inside your Stripe Dashboard</li>
+      <li>Generate recovery analytics for your account</li>
+    </ul>
+    <p>We do not sell, rent, or share your data with third parties for marketing or any other purpose.</p>
+
+    <h2>Data Retention</h2>
+    <p>Recovery event logs are retained for up to 90 days to support the recovery workflow and analytics. No Stripe customer personally identifiable information (PII) is stored permanently outside of Stripe's own systems.</p>
+
+    <h2>Data Security</h2>
+    <p>All data in transit is encrypted using TLS. We do not store raw Stripe API keys or webhook secrets beyond what is required for secure operation.</p>
+
+    <h2>Your Rights</h2>
+    <p>You may uninstall Toolcast Recovery from your Stripe Dashboard at any time. Upon uninstallation, we will delete any stored recovery event data associated with your account within 30 days.</p>
+
+    <h2>Third-Party Services</h2>
+    <p>Recovery emails are sent via Resend (resend.com). Recovery event data may be temporarily processed by Cloudflare Workers infrastructure. Neither service receives your Stripe credentials.</p>
+
+    <h2>Changes to This Policy</h2>
+    <p>We may update this policy as the product evolves. Material changes will be communicated via the Stripe App listing or by email to the address on your Stripe account.</p>
+
+    <hr>
+
+    <h2>Contact</h2>
+    <p>Questions about this policy or your data:<br>
+    <a href="mailto:interactivetools@gmail.com">interactivetools@gmail.com</a></p>
+
+    <p class="footer">Toolcast Recovery &middot; visualtools.cc</p>
+  </div>
+</body>
+</html>
